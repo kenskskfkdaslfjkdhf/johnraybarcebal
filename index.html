@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Ray Barcebal | Visual Artist & Creative Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <base target="_blank">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading Portfolio...</div>
+        </div>
+    </div>
+
+    <!-- Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">JR</span>
+                <span class="logo-full">John Ray</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#family" class="nav-link">Family</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="music-toggle" class="control-btn" title="Toggle Background Music">
+                    <i class="fas fa-music"></i>
+                </button>
+                <button id="mobile-menu-btn" class="control-btn mobile-only">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#family">Family</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="profile-container">
+                <div class="profile-wrapper">
+                    <img class="profile-pic" src="joed-profile.jpg" alt="John Ray Barcebal">
+                    <div class="profile-ring"></div>
+                    <div class="profile-glow"></div>
+                </div>
+            </div>
+            <div class="hero-text">
+                <p class="hero-greeting">Hi, I'm</p>
+                <h1 class="hero-name">John Ray Barcebal</h1>
+                <p class="hero-intro">a visual artist, student, and creative thinker who loves art, gaming, and digital creativity.</p>
+                <div class="typing-container">
+                    <span id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#gallery" class="btn btn-primary">
+                        <i class="fas fa-eye"></i> View Portfolio
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Contact
+                    </a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Who Am I?</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-card glass-card">
+                <div class="about-grid">
+                    <div class="about-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Name</span>
+                                <span class="info-value">John Ray Barcebal</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-birthday-cake"></i>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Age</span>
+                                <span class="info-value">20 Years Old</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Occupation</span>
+                                <span class="info-value">Student & Visual Artist</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Hobbies</span>
+                                <span class="info-value">Gaming, Drawing, Digital Art, Editing, Creative Design</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-description">
+                        <h3>My Creative Journey</h3>
+                        <p>
+                            Creativity is not just a skill—it's a way of seeing the world. I believe that every blank canvas 
+                            holds infinite possibilities, and every pixel tells a story. From the first sketch to the final 
+                            render, I pour my passion into every creation.
+                        </p>
+                        <p>
+                            As a visual artist and student, I'm constantly exploring new techniques, pushing boundaries, 
+                            and transforming imagination into reality. Whether it's through digital art, graphic design, 
+                            or immersive gaming experiences, my goal is to inspire and connect with others through the 
+                            universal language of creativity.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="50">0</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="20">0</span>
+                                <span class="stat-label">Artworks</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="5">0</span>
+                                <span class="stat-label">Awards</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="100">0</span>
+                                <span class="stat-label">Happy Clients</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Tree Section -->
+    <section id="family" class="family-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Family</span>
+                <h2 class="section-title">My Family Tree</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="family-tree">
+                <!-- Grandparents Level -->
+                <div class="tree-level grandparents">
+                    <div class="family-card" data-relation="Grandfather (Father's Side)">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <i class="fas fa-user-tie"></i>
+                            <h4>Edward Barcebal</h4>
+                            <span class="relation">Father's Side</span>
+                        </div>
+                    </div>
+                    <div class="family-card" data-relation="Grandmother (Father's Side)">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <i class="fas fa-user-nurse"></i>
+                            <h4>Winefreda Espanola</h4>
+                            <span class="relation">Father's Side</span>
+                        </div>
+                    </div>
+                    <div class="family-card" data-relation="Grandmother (Mother's Side)">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <i class="fas fa-user-nurse"></i>
+                            <h4>Nelida Acejo</h4>
+                            <span class="relation">Mother's Side</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connector Lines -->
+                <div class="tree-connectors">
+                    <div class="connector-line"></div>
+                </div>
+
+                <!-- Parents Level -->
+                <div class="tree-level parents">
+                    <div class="family-card" data-relation="Father">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <img class="family-img" src="father.jpg" alt="Raymund Barcebal">
+                            <h4>Raymund Barcebal</h4>
+                            <span class="relation">Parent</span>
+                        </div>
+                    </div>
+                    <div class="family-card" data-relation="Mother">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <img class="family-img" src="mother.jpg" alt="Amy Acejo">
+                            <h4>Amy Acejo</h4>
+                            <span class="relation">Parent</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connector Lines -->
+                <div class="tree-connectors">
+                    <div class="connector-line center"></div>
+                </div>
+
+                <!-- John Ray Level -->
+                <div class="tree-level center-level">
+                    <div class="family-card main-card" data-relation="Me">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <img class="family-img" src="joed-profile.jpg" alt="John Ray Barcebal">
+                            <h4>John Ray Barcebal</h4>
+                            <span class="relation">Me</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connector Lines -->
+                <div class="tree-connectors">
+                    <div class="connector-line branch"></div>
+                </div>
+
+                <!-- Siblings Level -->
+                <div class="tree-level siblings">
+                    <div class="family-card" data-relation="Sibling">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <img class="family-img" src="girlfriend.jpg" alt="Rheane Mae Barcebal">
+                            <h4>Rheane Mae Barcebal</h4>
+                            <span class="relation">Sister</span>
+                        </div>
+                    </div>
+                    <div class="family-card" data-relation="Sibling">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <img class="family-img" src="younger-brother.jpg" alt="Edrian Barcebal">
+                            <h4>Edrian Barcebal</h4>
+                            <span class="relation">Brother</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">My Accomplishments</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="achievements-timeline">
+                <div class="timeline-line"></div>
+
+                <div class="achievement-card left">
+                    <div class="achievement-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="achievement-content glass-card">
+                        <div class="achievement-badge">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3> DSPC 9TH PLACER</h3>
+                        <p>Participated in regional editorial cartooning competitions, showcasing creative talent and artistic vision.</p>
+                        <span class="achievement-date">2022 - Present</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card right">
+                    <div class="achievement-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="achievement-content glass-card">
+                        <div class="achievement-badge">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Best Creative Project</h3>
+                        <p>Awarded for outstanding creative project that demonstrated innovation, originality, and technical excellence.</p>
+                        <span class="achievement-date">2023</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card left">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="achievement-content glass-card">
+                        <div class="achievement-badge">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>School Recognition Award</h3>
+                        <p>Recognized by the school for exceptional contributions to arts and creative activities within the campus community.</p>
+                        <span class="achievement-date">2023</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card right">
+                    <div class="achievement-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="achievement-content glass-card">
+                        <div class="achievement-badge">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>c6 Arlecchino haver</h3>
+                        <p>have multiple constellation characters</p>
+                        <span class="achievement-date">2023 - 2024</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card left">
+                    <div class="achievement-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="achievement-content glass-card">
+                        <div class="achievement-badge">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>have regional badge with Masha</h3>
+                        <p>high win rate and high matches</p>
+                        <span class="achievement-date">2022 - Present</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Skills</span>
+                <h2 class="section-title">My Expertise</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skills-category glass-card">
+                    <h3 class="category-title">
+                        <i class="fas fa-laptop-code"></i>
+                        Technical Skills
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Digital Art</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Photo Editing</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Graphic Design</span>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Video Editing</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Basic Web Design</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3 class="category-title">
+                        <i class="fas fa-brain"></i>
+                        Personal Skills
+                    </h3>
+                    <div class="circular-skills">
+                        <div class="circular-skill" data-percent="95">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                <circle class="circle-progress" cx="50" cy="50" r="45"></circle>
+                            </svg>
+                            <div class="circular-content">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Creativity</span>
+                            </div>
+                        </div>
+                        <div class="circular-skill" data-percent="85">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                <circle class="circle-progress" cx="50" cy="50" r="45"></circle>
+                            </svg>
+                            <div class="circular-content">
+                                <i class="fas fa-comments"></i>
+                                <span>Communication</span>
+                            </div>
+                        </div>
+                        <div class="circular-skill" data-percent="80">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                <circle class="circle-progress" cx="50" cy="50" r="45"></circle>
+                            </svg>
+                            <div class="circular-content">
+                                <i class="fas fa-users"></i>
+                                <span>Teamwork</span>
+                            </div>
+                        </div>
+                        <div class="circular-skill" data-percent="88">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                <circle class="circle-progress" cx="50" cy="50" r="45"></circle>
+                            </svg>
+                            <div class="circular-content">
+                                <i class="fas fa-clock"></i>
+                                <span>Time Management</span>
+                            </div>
+                        </div>
+                        <div class="circular-skill" data-percent="82">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                <circle class="circle-progress" cx="50" cy="50" r="45"></circle>
+                            </svg>
+                            <div class="circular-content">
+                                <i class="fas fa-puzzle-piece"></i>
+                                <span>Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">My Creative Works</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="digital">Digital Art</button>
+                <button class="filter-btn" data-filter="sketches">Sketches</button>
+                <button class="filter-btn" data-filter="gaming">Gaming</button>
+                <button class="filter-btn" data-filter="school">School Projects</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="digital">
+                    <div class="gallery-image">
+                        <div class="placeholder-art digital-art">
+                            <img class="gallery-img" src="gallery1.jpg" alt="Digital Artwork 1">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Digital Masterpiece</h4>
+                                <p>Digital Art</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketches">
+                    <div class="gallery-image">
+                        <div class="placeholder-art sketch">
+                            <img class="gallery-img" src="gallery2.jpg" alt="Sketch 1">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Portrait Sketch</h4>
+                                <p>Sketch</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="gaming">
+                    <div class="gallery-image">
+                        <div class="placeholder-art gaming-art">
+                            <img class="gallery-img" src="gallery3.jpg" alt="Gaming Moment 1">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Epic Gaming Moment</h4>
+                                <p>Gaming</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="school">
+                    <div class="gallery-image">
+                        <div class="placeholder-art school-art">
+                            <img class="gallery-img" src="gallery4.jpg" alt="School Project 1">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Creative School Project</h4>
+                                <p>School Project</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="digital">
+                    <div class="gallery-image">
+                        <div class="placeholder-art digital-art">
+                            <img class="gallery-img" src="gallery5.jpg" alt="Digital Artwork 2">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Abstract Design</h4>
+                                <p>Digital Art</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketches">
+                    <div class="gallery-image">
+                        <div class="placeholder-art sketch">
+                            <img class="gallery-img" src="gallery6.jpg" alt="Sketch 2">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Character Design</h4>
+                                <p>Sketch</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="gaming">
+                    <div class="gallery-image">
+                        <div class="placeholder-art gaming-art">
+                            <img class="gallery-img" src="gallery7.jpg" alt="Gaming Moment 2">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Tournament Highlight</h4>
+                                <p>Gaming</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="school">
+                    <div class="gallery-image">
+                        <div class="placeholder-art school-art">
+                            <img class="gallery-img" src="gallery8.jpg" alt="School Project 2">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h4>Art Exhibition</h4>
+                                <p>School Project</p>
+                                <button class="view-btn"><i class="fas fa-expand"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <div class="lightbox-image"></div>
+            <div class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section" style="display:none;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Contact</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info glass-card">
+                    <h3>&nbsp;</h3>
+                    <p>Have a project in mind or just want to say hi? I'd love to hear from you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">johnray.barcebal@email.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+1 (555) 123-4567</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Philippines</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper glass-card">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-text">JR</span>
+                <p>John Ray Barcebal</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>John Ray Barcebal. All Rights Reserved.</p>
+            <p>Designed with <i class="fas fa-heart"></i> and Creativity</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Message sent successfully!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
